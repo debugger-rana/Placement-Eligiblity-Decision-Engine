@@ -27,17 +27,13 @@ public class Main {
             2026
         );
 
-        boolean percentagePass =
-            candidate.getPercentage() >= job.getMinimumPercentage();
+        boolean percentagePass = candidate.getPercentage() >= job.getMinimumPercentage();
 
-        boolean backlogPass =
-            candidate.getBacklogs() <= job.getMaximumBacklogs();
+        boolean backlogPass = candidate.getBacklogs() <= job.getMaximumBacklogs();
 
-        boolean yearPass =
-            graduationYear == job.getRequiredGraduationYear();
+        boolean yearPass = graduationYear == job.getRequiredGraduationYear();
 
-        boolean eligible =
-            percentagePass && backlogPass && yearPass;
+        boolean eligible = percentagePass && backlogPass && yearPass;
 
         System.out.println("================================");
         System.out.println("PLACEMENT ELIGIBILITY RESULT");
